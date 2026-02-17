@@ -1,0 +1,90 @@
+*{
+          margin: 0;
+          font-family: Sans-Serif, Courier, monospace;
+          box-sizing: border-box
+}
+
+body{
+          background-color: rgb(15, 17, 26);
+}
+
+header{
+          height: clamp(100px, 10vh, 300px );
+          background-color: rgb(22, 27, 41);
+          color: white;
+          text-align: center;
+          margin-left: 200px;
+          font-size: clamp(0.5rem, 0.5rem + 1vw, 1.5rem);
+}
+
+h1{
+          padding-top: clamp(40px, 6vh, 30px);
+}
+
+nav{      
+          position: fixed;
+          top: 0px;
+          left: 0px;
+          width: 200px;
+          height: 100%;
+          background-color:  rgb(26, 31, 46);
+}
+
+
+main{     
+          margin-left: 200px;
+          display: flex;
+          flex-direction: row;
+          
+}
+
+#mostcontent{
+          display: flex;
+          flex-direction: column;
+          
+          width: 70%;
+          height: 80vh;
+}
+
+#sidecontent{
+          margin-top: 25px;
+          border: 2px solid rgb(44, 46, 64);
+          margin-left: 20px;
+          width: 26%;
+          height: 64vh;
+          background-color: rgb(30, 36, 54);
+}
+
+.divs3{
+
+          background-color: rgb(30, 36, 54);
+          margin-top: 30px;
+          margin: 20px;
+          width: 15vw;
+          height: 10vh;
+          border: 2px solid rgb(7, 89, 147);
+
+}
+
+#innermostC1{
+display: flex;
+flex-direction: row;
+}
+#innermostC2{
+          margin: 20px;
+width: clamp(100px, 90%, 90vw);
+height: 50vh;
+border: 2px solid rgb(7, 89, 147);
+
+background-color: rgb(30, 36, 54);
+}
+
+h2{
+
+margin: 10vh 2vw 0 40px ;
+          color: white;
+
+}
+
+
+ 
